@@ -105,6 +105,21 @@
 
                         </li>
 
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+
+                        <li>
+                            <a href="{{ route('profile.edit') }}" class="dropdown-item">
+
+                                <i class="bi bi-person me-2"></i>
+
+                                Perfil
+
+                            </a>
+                        </li>
+
+
 
                         <li>
                             <hr class="dropdown-divider">
