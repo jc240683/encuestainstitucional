@@ -24,7 +24,7 @@
 <body class="font-sans antialiased">
     <div class="min-h-screen bg-gray-100 dark:bg-gray-900">
         {{-- Navegación que se muestra en todas las páginas --}}
-        @include('layouts.navigation')
+        @include('layouts.navegacion')
 
         <!-- Encabezado dinamico dentro del contenido de la página -->
         @isset($header)
